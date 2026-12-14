@@ -1,0 +1,16 @@
+check,passed,detail
+student_id is unique,True,320 ids / 320 rows
+student_id matches STU-nnnn,True,
+age within 16-60,True,
+attendance within 0-100,True,
+study hours within 0-60,True,
+GPA within 0-4,True,
+assignment_score within 0-100,True,
+midterm_score within 0-100,True,
+final_exam_score within 0-100,True,
+grades in vocabulary,True,
+programme vocabulary,True,
+no unexpected missing values,True,
+final_score present for all completers,True,
+final_score missing for non-completers,True,
+grade is Incomplete exactly for non-completers,True,

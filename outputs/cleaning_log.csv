@@ -1,0 +1,36 @@
+step,issue,rows_affected,action
+4.1 Text hygiene,leading/trailing whitespace,47,stripped; empty strings set to missing
+4.2 Identifier,IDs needing case/whitespace normalisation,3,standardised to STU-nnnn
+4.2 Identifier,invalid/missing student IDs,0,rows dropped
+4.3 Age,text values that could not be parsed,1,set to missing
+4.3 Age,impossible ages (<16 or >60),2,set to missing
+4.4 Gender,"non-standard labels (F/M, mixed case, padding)",3,mapped to Female/Male/Other; unmatched set to missing
+4.4 Programme,spelling/abbreviation variants,30,mapped to 5 official programme names
+4.4 Year of study,text format or value outside 1-4,2,extracted digits; invalid set to missing
+4.5 Numeric parsing,"values stored as text (%, units, padding)",49,numeric part extracted
+4.5 Numeric parsing,text with no numeric content,0,set to missing
+4.6 GPA scale,records captured on 0-100 scale,12,converted with GPA = pct x 4 / 100
+4.7 Range check,"attendance_rate outside [0, 100]",2,set to missing
+4.7 Range check,"study_hours_per_week outside [0, 60]",2,set to missing
+4.7 Range check,"previous_gpa outside [0, 4.0]",1,set to missing
+4.7 Range check,"assignment_score outside [0, 100]",2,set to missing
+4.7 Range check,"midterm_score outside [0, 100]",1,set to missing
+4.7 Range check,"final_exam_score outside [0, 100]",1,set to missing
+4.7 Range check,"library_visits_per_month outside [0, 40]",1,set to missing
+4.8 Dates,blank or unparseable enrolment dates,38,kept as missing (not used in core analysis)
+4.9 Duplicates,exact duplicate rows,8,removed
+4.9 Duplicates,duplicate student IDs with conflicting values,4,kept most complete record; conflict logged
+4.10 Missing categories,gender,9,set to explicit 'Unknown'
+4.10 Missing categories,programme,0,set to explicit 'Unknown'
+4.10 Missing categories,internet_access,3,set to explicit 'Unknown'
+4.10 Missing categories,part_time_job,3,set to explicit 'Unknown'
+4.10 Missing numerics,age,7,median imputation
+4.10 Missing numerics,attendance_rate,10,median imputation
+4.10 Missing numerics,study_hours_per_week,8,median imputation
+4.10 Missing numerics,previous_gpa,6,median imputation
+4.10 Missing numerics,assignment_score,8,median imputation
+4.10 Missing numerics,midterm_score,7,median imputation
+4.10 Missing numerics,library_visits_per_month,10,median imputation
+4.10 Missing outcomes,exam mark missing for completers,4,median imputation (isolated missings)
+4.10 Missing outcomes,exam mark missing for withdrawals,47,left missing; grade set to Incomplete
+4.11 Derived fields,stale/inconsistent letter grades,320,recomputed from final_score with fixed cut-offs

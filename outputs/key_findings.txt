@@ -1,0 +1,17 @@
+Q1 pass rate: 90.47619047619048
+Q1 at risk (score < 50): 26
+Q1 distinction (score >= 80): 22
+Q1 incomplete (no exam): 47
+Q2 strongest programme: BSc Computer Science
+Q2 strongest mean: 66.78051948051949
+Q2 weakest programme: BA Communication
+Q2 weakest mean: 61.661904761904765
+Q3 r attendance-final: 0.5925615017633512
+Q3 mean final (<70% attendance): 57.31414141414142
+Q3 mean final (>=85% attendance): 74.5304347826087
+Q4 final gap (No - Yes): -0.5447058823529431
+Q4 study-hours gap (No - Yes): 1.5888235294117639
+Q5 internet gap (Yes - No): 1.6561215269934593
+Q6 strongest correlate: previous_gpa
+Q6 strongest r: 0.6118333047619886
+Q7 IQR outliers final_score: 1

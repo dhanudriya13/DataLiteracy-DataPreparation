@@ -1,0 +1,10 @@
+variable,n,q1,q3,lower_fence,upper_fence,iqr_outliers,z_outliers,max
+age,320,18.75,21.0,15.375,24.375,0,0,24.0
+attendance_rate,320,65.0,79.0,44.0,100.0,2,0,100.0
+study_hours_per_week,320,8.0,17.0,-5.5,30.5,3,1,52.0
+previous_gpa,320,2.3575,3.03,1.3487500000000001,4.038749999999999,4,0,4.0
+assignment_score,320,58.75,75.0,34.375,99.375,1,1,99.0
+midterm_score,320,53.0,72.0,24.5,100.5,1,0,100.0
+final_exam_score,273,52.0,73.0,20.5,104.5,0,0,100.0
+final_score,273,56.5,71.5,34.0,94.0,1,1,92.4
+library_visits_per_month,320,4.0,8.0,-2.0,14.0,4,4,18.0

@@ -1,0 +1,20 @@
+column,description,type,valid_values,known_issues_in_raw
+student_id,Unique student identifier (STU-nnnn),identifier,STU-0001 to STU-0320,3 IDs lower-case with stray spaces
+age,Age in years at enrolment,integer,17-38,missing; 'twenty'; 7 and 99; whitespace
+gender,Self-reported gender,category,Female / Male / Other / Unknown,"F/M/N/A variants, mixed case, blanks"
+programme,Degree programme,category,5 programme names,8 spelling/abbreviation variants
+year_of_study,Current year of study,integer,1-4,stored as 'Year 1'; missing; impossible value 5
+enrolment_date,Date of first enrolment,date,2023-09-04 to 2024-10-28,"ISO, DD/MM/YYYY and 'Month D, YYYY' mixed; missing"
+attendance_rate,Share of scheduled classes attended (%),float,0-100,missing; '85%'; whitespace; 132; -5
+study_hours_per_week,Self-reported weekly study hours,float,1-52,missing; '12 hrs'; -3; genuine outlier 52
+previous_gpa,Prior-year GPA,float,1.2-4.0,missing; 12 records on 0-100 scale; 4.6; text
+assignment_score,Coursework assignment mark (%),float,0-100,missing; whitespace; marks above 100; -8
+midterm_score,Midterm test mark (%),float,0-100,missing; whitespace; marks above 100; -8
+final_exam_score,Final examination mark (%),float,0-100,missing for withdrawals (MAR); whitespace; out-of-range
+coursework_score,Weighted assignment + midterm mark (%),float,0-100,Missing where a component is missing
+final_score,Weighted final module mark (%),float,0-100,Missing for students who did not complete
+final_grade,"Letter grade A-F, or Incomplete",category,A-F / Incomplete,"lower-case, 'A ', 'C+', 'PASS', 'INC' variants"
+course_completed,Whether the student completed the module,category,Yes / No,No defects
+internet_access,Reliable internet access at home,category,Yes / No / Unknown,yes/Y/TRUE/FALSE variants; missing
+part_time_job,Whether the student works part-time,category,Yes / No / Unknown,yes/Y/N variants; missing
+library_visits_per_month,Self-reported library visits per month,integer,0-30,missing; '8 visits'; -2

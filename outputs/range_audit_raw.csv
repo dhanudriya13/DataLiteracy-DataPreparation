@@ -1,0 +1,9 @@
+variable,valid_range,min_seen,max_seen,out_of_range,examples
+age,16–60,7.0,99.0,2,"99, 7"
+attendance_rate,0–100,-5.0,132.0,2,"-5.0, 132.0"
+study_hours_per_week,0–60,-3.0,52.0,2,"-3.0, -3.0"
+previous_gpa,0–4.0,1.21,85.2,13,"48.5, 61.5, 85.2"
+assignment_score,0–100,-8.0,99.0,2,"-8.0, -8.0"
+midterm_score,0–100,-8.0,100.0,1,-8.0
+final_exam_score,0–100,-8.0,100.0,1,-8.0
+library_visits_per_month,0–40,-2.0,18.0,1,-2

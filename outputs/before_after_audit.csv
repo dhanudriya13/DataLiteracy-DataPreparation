@@ -1,0 +1,8 @@
+metric,raw,clean
+Rows,332,320
+Unique student IDs,320,320
+Columns,19,19
+Duplicate rows (by ID),12,0
+Missing cells,202,130
+Variables with any missing,14,3
+Numeric-typed columns,0,11

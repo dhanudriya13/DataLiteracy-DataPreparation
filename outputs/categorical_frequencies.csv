@@ -1,0 +1,29 @@
+variable,category,count,percent
+gender,Female,165,51.5625
+gender,Male,137,42.8125
+gender,Unknown,9,2.8125
+gender,Other,9,2.8125
+programme,BSc Computer Science,89,27.8125
+programme,BBA,76,23.75
+programme,BSc Statistics,55,17.1875
+programme,BSc Information Systems,51,15.937499999999998
+programme,BA Communication,49,15.312500000000002
+year_of_study,2,86,26.875
+year_of_study,1,85,26.5625
+year_of_study,3,84,26.25
+year_of_study,4,65,20.3125
+final_grade,C,92,28.749999999999996
+final_grade,D,76,23.75
+final_grade,B,57,17.8125
+final_grade,Incomplete,47,14.6875
+final_grade,A,22,6.875000000000001
+final_grade,E,22,6.875000000000001
+final_grade,F,4,1.25
+course_completed,Yes,273,85.3125
+course_completed,No,47,14.6875
+internet_access,Yes,272,85.0
+internet_access,No,45,14.0625
+internet_access,Unknown,3,0.9375
+part_time_job,No,205,64.0625
+part_time_job,Yes,112,35.0
+part_time_job,Unknown,3,0.9375
